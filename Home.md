@@ -15,7 +15,7 @@ When working on a feature/project, create a new branch for this. Do not push to 
 > [!CAUTION]
 > When switching branches after having already executed a build, third party dependencies may be lingering around and now be out of sync.
 > This is an issue which may go away over time, but
-> this is why I suggest creating fresh worktrees when starting new projects or rebasing onto the upstream project.
+> this is why I suggest creating fresh worktrees when starting new projects or rebasing onto the upstream project (i.e. `gitcode-main` branch).
 
 > [!WARNING]
 > The `gitcode-main` branch will not build out of the box on an up-to-date MacOS (because the upstream project does not).
