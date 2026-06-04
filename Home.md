@@ -12,10 +12,14 @@ This will run the post-checkout hook which initialises/updates the submodules as
 
 When working on a feature/project, create a new branch for this. Do not push to `gitcode-main`. See "feature branch" section below.
 
-> [!WARNING]
+> [!CAUTION]
 > When switching branches after having already executed a build, third party dependencies may be lingering around and now be out of sync.
 > This is an issue which may go away over time, but
 > this is why I suggest creating fresh worktrees when starting new projects or rebasing onto the upstream project.
+
+> [!WARNING]
+> The `gitcode-main` branch will not build out of the box on an up-to-date MacOS (because the upstream project does not).
+> Ask around team for patches.
 
 # Branches Overview
 
