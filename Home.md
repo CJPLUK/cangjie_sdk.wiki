@@ -66,3 +66,19 @@ git worktree add ../effectful-types -b $branchname
 cd ../effectful-types
 git -C cangjie_compiler switch -c $branchname
 ```
+
+# Rebasing changes to components onto newer gitcode/main
+
+Assuming you only make commits in the submodules:
+- cangjie_compiler
+- cangjie_runtime
+- cangjie_stdx
+... and used the githooks provided (or have each of those three checked out on a branch instead of detached HEAD), you can do the following do rebase your changes onto a more updated revision of the upstream repos:
+```
+git fetch origin
+git switch -c <new-rebase-name> origin/gitcode-main
+git submodule update --rebase cangjie_compiler cangjie_runtime cangjie_stdx
+git submodule update cangjie_tools third_party/ # Just switch those submodules to be in line with gitcode-main
+git add cangjie_compiler cangjie_runtime cangjie_stdx
+git commit -m "Rebase component changes onto <revision/tag/date>"
+```
