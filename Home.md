@@ -67,7 +67,7 @@ cd ../effectful-types
 git -C cangjie_compiler switch -c $branchname
 ```
 
-# Rebasing changes to components onto newer gitcode/main
+# Rebasing feature branch changes to components onto newer gitcode/main
 
 Assuming you only make commits in the submodules:
 - cangjie_compiler
