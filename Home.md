@@ -22,6 +22,8 @@ When working on a feature/project, create a new branch for this. Do not push to 
 > [!WARNING]
 > The `gitcode-main` branch will not build out of the box on an up-to-date MacOS (because the upstream project does not).
 > Ask around team for patches.
+>
+> Solutions to this problem are being considered.
 
 # Branches Overview
 
