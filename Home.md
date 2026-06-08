@@ -74,7 +74,7 @@ Assuming you only make commits in the submodules:
 - cangjie_runtime
 - cangjie_stdx
 
-... and used the githooks provided (or have each of those three checked out on a branch instead of detached HEAD), you can do the following do rebase your changes onto a more updated revision of the upstream repos:
+... and used the git hooks provided (or have each of those three checked out on a branch instead of detached HEAD), you can do the following do rebase your changes onto a more updated revision of the upstream repos:
 ```
 git fetch origin
 git switch -c <new-rebase-name> origin/gitcode-main
@@ -83,4 +83,5 @@ git submodule update cangjie_tools third_party/ # Just switch those submodules t
 git add cangjie_compiler cangjie_runtime cangjie_stdx
 git commit -m "Rebase component changes onto <revision/tag/date>"
 ```
-You may also consider renaming the branches in the submodules.
+For the choice of `<new-rebase-name>` you could follow the naming convention mentioned in section "feature branch". The commit messages on `gitcode-main` should contain the tags of the revisions used in the main submodules.
+You may also consider renaming the branches in the submodules to match.
