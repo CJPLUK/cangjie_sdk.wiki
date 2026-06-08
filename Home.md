@@ -83,3 +83,4 @@ git submodule update cangjie_tools third_party/ # Just switch those submodules t
 git add cangjie_compiler cangjie_runtime cangjie_stdx
 git commit -m "Rebase component changes onto <revision/tag/date>"
 ```
+You may also consider renaming the branches in the submodules.
