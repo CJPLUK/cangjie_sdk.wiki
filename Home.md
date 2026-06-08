@@ -39,6 +39,10 @@ This is the branch to work on features of the framework itself, instead of track
 
 This branch will be periodically merged into `gitcode-main` with changes that are orthogonal to the cronjob commits that `gitcode-main` receives independently.
 
+> [!CAUTION]
+> Do not update component submodules in this branch as this will hinder future merges into `gitcode-main`.
+> If this is necessary, instead merge `gitcode-main` into `framework`.
+
 ## Feature branches
 If adding a new branch to the main shared repo (CJPLUK/cangjie_sdk instead of fork), try keeping to the naming convention:
 ```
