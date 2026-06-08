@@ -73,6 +73,7 @@ Assuming you only make commits in the submodules:
 - cangjie_compiler
 - cangjie_runtime
 - cangjie_stdx
+
 ... and used the githooks provided (or have each of those three checked out on a branch instead of detached HEAD), you can do the following do rebase your changes onto a more updated revision of the upstream repos:
 ```
 git fetch origin
