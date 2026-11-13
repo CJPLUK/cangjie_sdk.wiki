@@ -8,9 +8,9 @@ chmod +x .githooks/* # probably not necessary
 cp .githooks/* .git/hooks/
 git checkout gitcode-main
 ```
-This will run the post-checkout hook which initialises/updates the submodules as well as adding extra remotes `cjpluk-ssh` and `gitcode` to relevant submodules. The hook is also useful for saving time, network and memory when adding worktrees (personal recommendation to insulate from gitcode outages).
+This will run the post-checkout hook which initialises/updates the submodules as well as adding extra remotes `cjpluk-ssh` and `gitcode` to relevant submodules.
 
-Build instructions in README. Including the low effort option of starting [opencode](https://opencode.ai/) inside a docker container which you can ask to build for you (or other project questions).
+Build instructions in README.
 
 When working on a feature/project, create a new branch for this. Do not push to `gitcode-main`. See "feature branch" section below. And to rebase your component changes see section "Rebasing changes to components onto newer gitcode/main".
 
